@@ -1,6 +1,6 @@
 ---
 
-<summary><b>📌 [프로젝트 개요] MCM Scene Fit 기획 및 속성 요약 (클릭하여 펼치기)</b></summary>
+<b>📌 [프로젝트 개요] MCM Scene Fit 기획 및 속성 요약 </b>
 
 <br>
 
